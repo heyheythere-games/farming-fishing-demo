@@ -6,7 +6,7 @@ Play the demo of **Farming & Fishing System**, an Unreal Engine plugin by heyhey
 
 - [Latest release](../../releases/latest): `FarmingDemo-Win64.zip`, for Windows 10 or 11, 64-bit.
 - Unzip it anywhere and run `FarmingDemo.exe`.
-- The demo shows the plugin's version 1.1.0, the same one sold on Fab.
+- The demo shows the plugin's version 1.4.0, the same one sold on Fab.
 
 ## Controls
 
@@ -15,12 +15,14 @@ Play the demo of **Farming & Fishing System**, an Unreal Engine plugin by heyhey
 | Move | W A S D | Left stick |
 | Look | Mouse | Right stick |
 | Jump | Space | A |
-| Tool | 1 to 6, wheel | LB, RB |
+| Tool | 1 to 7, wheel | LB, RB |
 | Use, cast, reel | Left click | RT |
-| Next seed | E | X |
+| Next seed, planter, bait | E | X |
+| Previous seed, planter, bait | Q | Y |
 | Sleep, by the bed | Z |  |
 | Wait an hour, next season | T, F3 |  |
 | Save, load | F5, F9 |  |
+| Fish book, guide | Tab, G |  |
 
 ## More
 
