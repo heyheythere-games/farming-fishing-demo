@@ -1,12 +1,13 @@
-# Farming & Fishing System: playable demo
+# Farming & Fishing System · Windows demo
 
-Play the demo of **Farming & Fishing System**, an Unreal Engine plugin by heyheythere, before you buy it.
+Grow crops and take a fishing rod to the water. Try the controls in the in-game guide.
 
 ## Download
 
-- [Latest release](../../releases/latest): `FarmingDemo-Win64.zip`, for Windows 10 or 11, 64-bit.
-- Unzip it anywhere and run `FarmingDemo.exe`.
-- The demo shows the plugin's version 1.4.0, the same one sold on Fab.
+[Get the 64-bit Windows demo](https://github.com/heyheythere-games/farming-fishing-demo/releases/latest) for Windows 10 or 11.
+Extract **FarmingDemo-Win64.zip** and run **FarmingDemo.exe**.
+
+This demo shows version 1.5.0. The version available on Fab may differ while updates are under review.
 
 ## Controls
 
@@ -26,5 +27,4 @@ Play the demo of **Farming & Fishing System**, an Unreal Engine plugin by heyhey
 
 ## More
 
-- Guide: https://heyheythere.com/docs/farming-fishing/
-- Support: spyridwn.pd@gmail.com
+[Illustrated guide](https://heyheythere.com/docs/farming-fishing/) · [Support](mailto:spyridwn.pd@gmail.com)
