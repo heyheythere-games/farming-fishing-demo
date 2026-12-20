@@ -7,7 +7,7 @@ Grow crops and take a fishing rod to the water. Try the controls in the in-game 
 [Get the 64-bit Windows demo](https://github.com/heyheythere-games/farming-fishing-demo/releases/latest) for Windows 10 or 11.
 Extract **FarmingDemo-Win64.zip** and run **FarmingDemo.exe**.
 
-This demo shows version 1.5.0. The version available on Fab may differ while updates are under review.
+This demo shows version 1.6.0. The version available on Fab may differ while updates are under review.
 
 ## Controls
 
@@ -27,4 +27,4 @@ This demo shows version 1.5.0. The version available on Fab may differ while upd
 
 ## More
 
-[Illustrated guide](https://heyheythere.com/docs/farming-fishing/) · [Support](mailto:spyridwn.pd@gmail.com)
+[Get it on Fab](https://www.fab.com/listings/20a5eea9-9b37-48d9-8a10-efdd5a2dbd58) · [Illustrated guide](https://heyheythere.com/docs/farming-fishing/) · [Support](mailto:spyridwn.pd@gmail.com)
